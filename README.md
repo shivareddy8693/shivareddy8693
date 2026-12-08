@@ -1,69 +1,100 @@
-<div align="center">
+<h1 align="center">Shiva Reddy Marri</h1>
 
-# Shiva Reddy Marri
+<p align="center">
+  <strong>Applied AI & Machine Learning · Generative AI · Software Engineering</strong><br>
+  M.S. Computer Science, Arizona State University · May 2027<br>
+  Tempe, Arizona, USA
+</p>
 
-**AI & Machine Learning | Generative AI | Software Engineering**
+<p align="center">
+  <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
+  <a href="#technical-skills">Technical skills</a> &nbsp;·&nbsp;
+  <a href="#education">Education</a> &nbsp;·&nbsp;
+  <a href="https://github.com/shivareddy8693?tab=repositories">Repositories</a>
+</p>
 
-M.S. in Computer Science · Arizona State University · Class of 2027  
-Tempe, Arizona, USA
+---
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-2563EB?style=flat-square)](#technical-toolkit)
-[![Generative AI](https://img.shields.io/badge/Generative%20AI-7C3AED?style=flat-square)](#current-focus)
-[![Projects](https://img.shields.io/badge/Explore%20Projects-24292F?style=flat-square&logo=github&logoColor=white)](#selected-projects)
+## About
 
-</div>
+I'm a graduate student in Computer Science at Arizona State University with a background in AI and machine learning. My work spans applied ML, AI-assisted applications, computer vision and software systems, with an emphasis on reproducible experiments, testing and practical implementations.
 
-## About me
+**Open to full-time, new-graduate AI/ML, Generative AI and Software Engineering opportunities in 2027.**
 
-I'm a Computer Science graduate student at Arizona State University with a bachelor's degree in Computer Science and Engineering (AI & ML). My interests lie at the intersection of machine learning, intelligent applications and reliable software systems.
+## Selected work
 
-My project experience spans recommendation systems, computer vision, conversational AI interfaces and blockchain applications. I enjoy turning technical concepts into usable prototypes and evaluating how well they work through experiments, testing and clear documentation.
+### [01 — MovieLens Recommender](https://github.com/shivareddy8693/slt-recommender)
 
-**Open to 2027 new-grad opportunities in AI Engineering, Machine Learning, Generative AI and Software Engineering.**
+**Applied machine learning · Recommendation systems**
 
-## Selected projects
+Co-authored a matrix-factorization study using mini-batch stochastic gradient descent and L2 regularization. Evaluated 12 model configurations on the MovieLens 100K dataset, using validation RMSE for model selection and a held-out test set for evaluation.
 
-| Project | What it demonstrates |
+| Dataset | Test RMSE | Baseline RMSE |
+| :--- | :--- | :--- |
+| 100,000 ratings | **0.9227** | 1.1368 |
+
+The selected model reduced test RMSE by approximately **18.8%** relative to the global-mean baseline on the documented split.
+
+`Python` `NumPy` `pandas` `Matplotlib`
+
+[Source code](https://github.com/shivareddy8693/slt-recommender) · [Project report](https://github.com/shivareddy8693/slt-recommender/blob/main/report/Final_MovieLens_Project_Report.pdf) · [Experiment results](https://github.com/shivareddy8693/slt-recommender/tree/main/results)
+
+### [02 — Kinex Studio](https://github.com/shivareddy8693/kinex)
+
+**Conversational AI · Interactive 3D applications · SunHacks 9.0**
+
+A collaborative browser-based 3D workspace for natural-language scene creation, gesture-driven interaction and model editing. My merged pull request in my fork documents improvements to the studio interface, interaction reliability, model import/export and AI fallbacks.
+
+The PR documents **83 passing automated tests** and 12 integration cases at the time of validation.
+
+`React` `Three.js` `MediaPipe` `Gemini` `JavaScript`
+
+[Source code](https://github.com/shivareddy8693/kinex) · [Merged contribution](https://github.com/shivareddy8693/kinex/pull/1)
+
+### [03 — BidGuard](https://github.com/shivareddy8693/bidguard)
+
+**Multi-agent AI · Fraud risk assessment · Blockchain**
+
+A team-built auction prototype that combines four specialist AI agents for listing risk assessment with a human-reviewed dispute workflow. The project integrates image provenance checks, seller risk signals and Solana devnet escrow. AI recommendations are advisory; transaction execution remains separate.
+
+`Gemini` `Next.js` `MongoDB` `Solana` `Anchor`
+
+[Source code](https://github.com/shivareddy8693/bidguard) · [Project documentation](https://github.com/shivareddy8693/bidguard#readme)
+
+### [04 — Supply Chain Provenance](https://github.com/shivareddy8693/cse540-smart-contract-project)
+
+**Software engineering · Smart contracts**
+
+Collaborative ASU course project implementing role-based product registration, custody transfers and regulator verification. The smart-contract prototype includes **8 documented tests** covering valid workflows and unauthorized operations.
+
+`Solidity` `Hardhat` `Ethereum` `GitHub Actions`
+
+[Source code & tests](https://github.com/shivareddy8693/cse540-smart-contract-project)
+
+## Technical skills
+
+| Domain | Tools & technologies |
 | :--- | :--- |
-| **[Kinex Studio](https://github.com/shivareddy8693/kinex)** — Conversational 3D workspace | SunHacks 9.0 team project combining AI-assisted scene creation, webcam gesture controls and interactive 3D editing. My [merged PR in my fork](https://github.com/shivareddy8693/kinex/pull/1) documents studio improvements and automated validation. **React · Three.js · MediaPipe · Gemini** |
-| **[MovieLens Recommender](https://github.com/shivareddy8693/slt-recommender)** — Applied machine learning | Co-authored a matrix-factorization study using mini-batch SGD on **100,000 ratings**. The selected model achieved **0.9227 test RMSE** versus **1.1368** for the global-mean baseline on the documented split. **Python · NumPy · pandas · Matplotlib** |
-| **[BidGuard](https://github.com/shivareddy8693/bidguard)** — AI-assisted auction trust | Team project exploring multi-agent listing risk assessment, image provenance checks and human-reviewed dispute recommendations alongside Solana devnet escrow. **Gemini · Next.js · Solana · MongoDB** |
-| **[Supply Chain Provenance](https://github.com/shivareddy8693/cse540-smart-contract-project)** — Blockchain engineering | Collaborative ASU smart-contract prototype for role-based product registration, custody transfers and regulator verification, with eight documented contract tests. **Solidity · Hardhat · Ethereum** |
-
-Additional academic project experience includes real-time vehicle detection and tracking with YOLOv3 and SORT, and data-intensive applications using Apache Spark and PostgreSQL.
-
-## Technical toolkit
-
-| Area | Languages, tools & concepts |
-| :--- | :--- |
-| Programming | Python, C++, SQL, JavaScript, Scala |
-| AI & ML | PyTorch, scikit-learn, NumPy, pandas, model evaluation, NLP, computer vision |
-| Data engineering | PostgreSQL, Apache Spark, Neo4j, RocksDB |
+| Languages | Python, C++, SQL, JavaScript, Scala |
+| AI & machine learning | PyTorch, scikit-learn, NumPy, pandas, NLP, computer vision, model evaluation |
+| Data systems | PostgreSQL, Apache Spark, Neo4j, RocksDB |
 | Application development | React, Three.js, Vite, API integration |
-| Engineering tools | Git, GitHub, Docker, JUnit, Hardhat |
-| Blockchain | Solidity, Ethereum |
+| Engineering practices | Git, Docker, automated testing, experiment documentation |
 
-## Current focus
+Additional academic experience includes real-time vehicle detection and tracking with YOLOv3 and SORT.
 
-- Building end-to-end AI applications, with an emphasis on retrieval-augmented generation (RAG), LLM-powered agents and evaluation.
-- Deepening practical skills in Python, model integration, backend APIs and deployment.
-- Strengthening data structures, algorithms and software engineering fundamentals.
+**Current learning focus:** LLM application development, retrieval-augmented generation (RAG), agent workflows, evaluation and backend deployment.
 
 ## Education
 
 **Arizona State University** — M.S. in Computer Science  
-2025 – Expected May 2027
+2025 – Expected May 2027 · Tempe, Arizona
 
 **C. V. Raman Global University** — B.Tech. in Computer Science and Engineering (AI & ML)  
-2024 graduate
+Graduated 2024 · India
 
 ---
 
-<div align="center">
-
-**Interested in building useful AI systems backed by sound engineering.**
-
-[Explore my repositories](https://github.com/shivareddy8693?tab=repositories) · [GitHub profile](https://github.com/shivareddy8693)
-
-</div>
+<p align="center">
+  <a href="https://github.com/shivareddy8693?tab=repositories">Explore all public repositories</a>
+</p>
