@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="250" viewBox="0 0 1120 250" role="img" aria-labelledby="title description">
+  <title id="title">Hi, I'm Shiva Reddy Marri</title>
+  <desc id="description">AI engineering, retrieval-augmented generation and computer vision. A document with a verified source on the left and a squat tracked by joint landmarks on the right.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25">
+      <stop stop-color="#0C3037"/><stop offset=".48" stop-color="#091424"/><stop offset="1" stop-color="#162849"/>
+    </linearGradient>
+    <linearGradient id="rule"><stop stop-color="#59E4BB"/><stop offset="1" stop-color="#84BAFF"/></linearGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#A6D0F7" opacity=".26"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white"/><stop offset=".32"/><stop offset=".68"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="sides"><rect width="1120" height="250" fill="url(#fade)"/></mask>
+    <style>
+      text {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}
+      .mono {font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace}
+      @media(prefers-reduced-motion: no-preference) {
+        .check {stroke-dasharray: 38; animation: verify 7s ease-in-out infinite}
+        .pulse {animation: spot 3.5s ease-in-out infinite}
+      }
+      @keyframes verify { 0%, 78%, 100% {stroke-dashoffset:0} 87% {stroke-dashoffset:38} }
+      @keyframes spot {0%,100% {opacity:.11} 55% {opacity:.34}}
+    </style>
+  </defs>
+  <rect width="1120" height="250" rx="22" fill="url(#night)"/>
+  <rect width="1120" height="250" rx="22" fill="url(#dots)" mask="url(#sides)"/>
+  <g fill="none" stroke="#59E4BB" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="125" r="90" opacity=".12"/><circle cx="128" cy="125" r="75" opacity=".23" stroke-dasharray="3 8"/>
+    <g stroke-width="3">
+      <path opacity=".36" d="M88 83h-8a5 5 0 0 0-5 5v89a5 5 0 0 0 5 5h65"/>
+      <path fill="#0B3039" d="M97 68h45l23 23v68a6 6 0 0 1-6 6H97a6 6 0 0 1-6-6V74a6 6 0 0 1 6-6Z"/>
+      <path d="M142 69v21h22M107 101h21M107 115h39M107 129h26M107 143h12"/>
+      <circle cx="160" cy="153" r="25" fill="#0E353E"/>
+      <path class="check" stroke-width="5" d="m148 153 8 8 16-17"/>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <text class="mono" x="561" y="65" fill="#88E0DE" font-size="18" font-weight="600" letter-spacing="4">AI ENGINEERING</text>
+    <text x="560" y="137" font-size="54" font-weight="700" fill="#F6FAFF" letter-spacing="-1.4">Hi, I'm Shiva Reddy Marri</text>
+    <text x="560" y="186" fill="#C6D7EB" font-size="24">Generative AI  ·  Computer Vision  ·  Backend Systems</text>
+    <rect x="504" y="215" width="112" height="3" rx="1.5" fill="url(#rule)"/>
+  </g>
+  <g transform="translate(991,125)" fill="none" stroke="#8BC5FF" stroke-linejoin="round" stroke-linecap="round">
+    <circle r="90" opacity=".13"/><circle r="75" opacity=".26" stroke-dasharray="3 8"/>
+    <path d="M-65 59H63M-47-54v113M14-60v119" opacity=".23" stroke-dasharray="4 6"/>
+    <path d="m-10-32-36 47 45 7-12 36h20m-17-90 25 22 33 2" stroke-width="4" opacity=".39"/>
+    <path d="M-2-47-9-32-34 12 17 10 5 58h22M-9-32l33 6 35-5" stroke-width="5"/>
+    <circle cx="2" cy="-59" r="12" stroke-width="4" fill="#182E50"/>
+    <path d="M-7 11Q-6 28 11 33" stroke="#6CE4C0" stroke-width="2.5"/>
+    <circle cx="17" cy="10" r="19" stroke="none" fill="#6CE4C0" class="pulse" opacity=".22"/>
+    <g fill="#10223B" stroke-width="3"><circle cx="-9" cy="-32" r="5"/><circle cx="24" cy="-26" r="5"/><circle cx="59" cy="-31" r="5"/>
+    <g stroke="#6CE4C0"><circle cx="-34" cy="12" r="6"/><circle cx="17" cy="10" r="6"/><circle cx="5" cy="58" r="6"/></g></g>
+  </g>
+</svg>
