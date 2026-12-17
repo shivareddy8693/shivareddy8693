@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="30" viewBox="0 0 324 30" role="img" aria-label="MiniLM, FAISS, Qwen2.5, MediaPipe">
+  <g font-family="Arial, sans-serif" font-weight="bold" font-size="13" text-anchor="middle">
+    <rect x="0" y="0" width="73" height="30" rx="7" fill="#D6F6EE"/><text x="36.5" y="19.7" fill="#055B51">MiniLM</text>
+    <rect x="79" y="0" width="66" height="30" rx="7" fill="#E2EDFF"/><text x="112" y="19.7" fill="#204B94">FAISS</text>
+    <rect x="151" y="0" width="79" height="30" rx="7" fill="#EEE6FF"/><text x="190.5" y="19.7" fill="#6734AB">Qwen2.5</text>
+    <rect x="236" y="0" width="88" height="30" rx="7" fill="#FFECD9"/><text x="280" y="19.7" fill="#963E0C">MediaPipe</text>
+  </g>
+</svg>
